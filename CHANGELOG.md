@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.24](https://github.com/thebentobot/bento-web/compare/v0.5.23...v0.5.24) (2026-11-28)
+
+
+### Bug Fixes
+
+* **build:** output bundle visualizer stats.html outside dist ([d59c3d4](https://github.com/thebentobot/bento-web/commit/d59c3d485c78e7cec75151dd16d910c6d5639fa0))
+* **build:** output bundle visualizer stats.html outside dist ([49f6f27](https://github.com/thebentobot/bento-web/commit/49f6f271345da6bd386c947a73b488d3bc416a3a))
+
 ## [0.5.23](https://github.com/thebentobot/bento-web/compare/v0.5.22...v0.5.23) (2026-11-18)
 
 
