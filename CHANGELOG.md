@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.25](https://github.com/thebentobot/bento-web/compare/v0.5.24...v0.5.25) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update better-auth monorepo to ^1.7.28 ([b01080a](https://github.com/thebentobot/bento-web/commit/b01080a6054bbd7ff7a24fbc467447662eabf7d3))
+* **deps:** update better-auth monorepo to ^1.7.28 ([318629d](https://github.com/thebentobot/bento-web/commit/318629daf959f1d4cf14c0fca44295181afc34ce))
+
 ## [0.5.24](https://github.com/thebentobot/bento-web/compare/v0.5.23...v0.5.24) (2026-11-28)
 
 
