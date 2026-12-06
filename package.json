@@ -35,8 +35,8 @@
         "prepare": "husky"
     },
     "devDependencies": {
-        "@astrojs/cloudflare": "^14.4.9",
-        "@astrojs/sitemap": "^3.7.6",
+        "@astrojs/cloudflare": "^14.4.10",
+        "@astrojs/sitemap": "^3.7.7",
         "@astrojs/svelte": "^9.1.6",
         "@commitlint/cli": "^21.2.4",
         "@commitlint/config-conventional": "^21.2.4",
@@ -46,7 +46,7 @@
         "@types/luxon": "^3.7.6",
         "@types/node": "^26.6.11",
         "@typescript-eslint/parser": "^8.74.0",
-        "astro": "^7.4.13",
+        "astro": "^7.4.14",
         "drizzle-kit": "^0.31.11",
         "eslint": "^10.15.0",
         "eslint-config-prettier": "^10.1.9",
