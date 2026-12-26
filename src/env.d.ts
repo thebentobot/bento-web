@@ -2,10 +2,23 @@ declare interface CloudflareEnv {
     DB: D1Database;
     BETTER_AUTH_URL?: string;
     BETTER_AUTH_TRUSTED_ORIGINS?: string;
+    BETTER_AUTH_SECRET?: string;
     DISCORD_CLIENT_ID?: string;
     DISCORD_CLIENT_SECRET?: string;
     API_URL?: string;
     API_KEY?: string;
+}
+
+declare namespace Cloudflare {
+    interface Env {
+        BETTER_AUTH_URL?: string;
+        BETTER_AUTH_TRUSTED_ORIGINS?: string;
+        BETTER_AUTH_SECRET?: string;
+        DISCORD_CLIENT_ID?: string;
+        DISCORD_CLIENT_SECRET?: string;
+        API_URL?: string;
+        API_KEY?: string;
+    }
 }
 
 declare namespace App {

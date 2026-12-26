@@ -10,7 +10,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
     }
     if (!env?.DB) {
         console.error(
-            "Cloudflare D1 binding (env.DB) is not available. Ensure wrangler bindings are configured."
+            "Cloudflare D1 binding (env.DB) is not available. Ensure bindings are configured in cloudflare.config.ts."
         );
         context.locals.user = null;
         context.locals.session = null;

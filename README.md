@@ -32,7 +32,7 @@ Open `http://localhost:4321`.
 
 ## Database
 
-The schema is in `src/db/schema.ts`; migrations are in `drizzle/`. The runtime database uses the `DB` binding in [wrangler.jsonc](wrangler.jsonc).
+The schema is in `src/db/schema.ts`; migrations are in `drizzle/`. The runtime database uses the `DB` binding in [cloudflare.config.ts](cloudflare.config.ts).
 
 After changing the schema:
 
@@ -57,13 +57,13 @@ Use Conventional Commits for commit messages.
 
 ## Deployment
 
-Configure the D1 binding in `wrangler.jsonc` and the API and auth variables in Cloudflare for the target environment.
+Configure the D1 bindings in `cloudflare.config.ts` and the API and auth variables in Cloudflare for the target environment. The `staging` mode deploys the staging Worker and database, while the `prod` mode deploys the production Worker and database.
 
 ```sh
 npm run deploy:staging
 npm run deploy:production
 ```
 
-Both commands build the site before deploying. `npm run preview` builds and starts a remote Wrangler preview.
+Both commands build the site before deploying with `cf`. `npm run preview` builds and starts a local preview of the site.
 
 Licensed under AGPL-3.0. See [LICENSE](LICENSE). Avatar illustration by [Dan](https://twitter.com/dannalanart).
