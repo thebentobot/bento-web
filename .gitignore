@@ -32,3 +32,6 @@ worker-configuration.d.ts
 # local sqlite database
 local.db
 worker-configuration.d.ts
+
+# cloudflare build output and generated types
+.cloudflare/

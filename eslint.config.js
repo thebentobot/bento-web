@@ -9,7 +9,14 @@ import tseslint from "typescript-eslint";
 export default [
     {
         // Ignore generated files and node_modules
-        ignores: ["dist/**", "node_modules/**", ".astro/**", ".vercel/**", "**/*.jsonc"],
+        ignores: [
+            "dist/**",
+            "node_modules/**",
+            ".astro/**",
+            ".cloudflare/**",
+            ".vercel/**",
+            "**/*.jsonc",
+        ],
     },
     eslintJs.configs.recommended,
     ...tseslint.configs.recommended,

@@ -1,2 +1,2 @@
 *.jsonc
-worker-configuration.d.ts
+.cloudflare/

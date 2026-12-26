@@ -11,7 +11,7 @@ Bento Web is the website for Bento Bot, a Discord bot. Built with Astro (SSR mod
 ```bash
 npm run dev          # Start dev server (Astro on port 4321)
 npm run build        # Build for production
-npm run preview      # Build and run with wrangler (remote preview)
+npm run preview      # Build and run a local preview
 npm run lint         # Run ESLint
 npm run lint:fix     # Fix ESLint errors
 npm run format       # Format with Prettier
@@ -23,8 +23,8 @@ npm run format       # Format with Prettier
 npm run db:generate         # Generate SQL from schema changes
 npm run db:migrate:local    # Apply migrations locally
 npm run db:migrate          # Apply migrations to remote D1
-npm run db:execute:local -- --file ./drizzle/<migration>.sql  # Execute specific SQL locally
-npm run db:execute -- --file ./drizzle/<migration>.sql        # Execute specific SQL remotely
+npm run db:execute:local -- --sql "SELECT 1"  # Run ad-hoc SQL locally
+npm run db:execute -- --sql "SELECT 1"        # Run ad-hoc SQL remotely
 ```
 
 Database schema is defined in `src/db/schema.ts`. After schema changes: generate SQL, apply locally, test, then apply remotely.
@@ -35,7 +35,7 @@ Database schema is defined in `src/db/schema.ts`. After schema changes: generate
 
 - **Cloudflare Workers** with D1 database binding (`DB`)
 - Environment variables via Cloudflare (not `.env` in production): `API_URL`, `API_KEY`, `BETTER_AUTH_*`, `DISCORD_CLIENT_*`
-- `wrangler.jsonc` configures D1 binding and Worker settings
+- `cloudflare.config.ts` configures D1 bindings and Worker settings for the `staging`, `prod`, and default modes
 
 ### Authentication Flow
 
