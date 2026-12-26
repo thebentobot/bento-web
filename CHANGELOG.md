@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.29](https://github.com/thebentobot/bento-web/compare/v0.5.28...v0.5.29) (2026-12-26)
+
+
+### Bug Fixes
+
+* migrate Cloudflare Workers config to cf ([d7c22d3](https://github.com/thebentobot/bento-web/commit/d7c22d379189cdfbaa83f260a064575d525e821d))
+
 ## [0.5.28](https://github.com/thebentobot/bento-web/compare/v0.5.27...v0.5.28) (2026-12-25)
 
 
