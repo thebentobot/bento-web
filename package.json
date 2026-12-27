@@ -6,7 +6,7 @@
         "url": "https://chrkn.dev"
     },
     "type": "module",
-    "version": "0.5.30",
+    "version": "0.5.31",
     "engines": {
         "node": ">=26.15.1"
     },
